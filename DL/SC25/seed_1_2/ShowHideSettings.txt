@@ -1,0 +1,2 @@
+ViewDeviceName=True
+ViewApplicationFlow=True

@@ -1,0 +1,43 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.89644835941867,
+              10.619125227356793
+            ],
+            [
+              80.29275164058134,
+              10.619125227356793
+            ],
+            [
+              80.29275164058134,
+              15.317687590908784
+            ],
+            [
+              74.89644835941867,
+              15.317687590908784
+            ],
+            [
+              74.89644835941867,
+              10.619125227356793
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Bounding Box Path",
+        "fill": "#ffffff",
+        "fill-opacity": 0,
+        "stroke": "#ffffff",
+        "stroke-width": 3,
+        "stroke-opacity": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+NTN_Radio_Measurement_Logs=True
+NTN_UE_Beam_Association=True
+NTN_Interference_Source_Log=False
+LTENR_Radio_Resource_Allocation=False
+LTENR_CODEBLOCK_LOG=False
+APPLICATION_PACKET_LOG=False

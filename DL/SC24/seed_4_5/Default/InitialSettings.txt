@@ -1,0 +1,16 @@
+IOPath=E:\Temp\NetSim\pro_15.1\Default\
+Selected_Network=Bent_Pipe
+GridWidth=180
+GridLength=90
+Xmin=-180
+Ymin=-90
+OriginPosition=0
+BackGroundImage=No background image is selected
+EnableGridSettings=False
+EnableSimulationTime=True
+PlacementAreaX_Bent_Pipe=5000
+PlacementAreaY_Bent_Pipe=2500
+BeamConfigurationView=Standard
+CameraSettings=19.894181722994787,77.6668441408111,19.912706309814645,77.68796604440799
+AOI_Path=E:\Temp\NetSim\pro_15.1\Default\AOI.geojson
+NetworkGeometryMode=Globe
